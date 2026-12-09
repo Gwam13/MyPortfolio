@@ -46,14 +46,28 @@ html{
 
 .cons{
     box-sizing: border-box;
+    display:flex;
     width: 100%;                /* fills the whole section */
     height: 350px;
-    position: relative;
+   /* position: relative;*/
     overflow: hidden;           /* name can never leave the border */
 
     background: transparent;
     border: 2px solid blue;
     border-radius: 30px;
+}
+.profilePic{
+    flex: 0 0 25%; /* 1/4 of the border */
+    width: 25%;
+    height: 100%;
+    object-fit:cover;
+    display: block;
+}
+.stage{
+    flex: 0 0 75%;
+    position: relative; /* name positioned inside*/
+    overflow: hidden; /*name can never leave  this area*/
+    height:100%;
 }
 
 .movable{
