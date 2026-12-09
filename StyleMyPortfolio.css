@@ -1,0 +1,90 @@
+
+html{
+    background-color:white;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+    background-color: #10243e;
+    margin-bottom:40px;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.nav-links{
+    display: flex;
+    flex: 1;
+    justify-content: space-evenly;
+}
+.nav-links span{
+    flex: 1;
+    display: flex;
+}
+.navbar a{
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    padding:10px 0;
+}
+.navbar a:hover{
+    color:white;
+    background-color: orange;
+}
+
+
+
+.hero{
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #10243e;
+    padding: 20px;              /* stops text touching the screen edge */
+}
+
+.cons{
+    box-sizing: border-box;
+    width: 100%;                /* fills the whole section */
+    height: 350px;
+    position: relative;
+    overflow: hidden;           /* name can never leave the border */
+
+    background: transparent;
+    border: 2px solid blue;
+    border-radius: 30px;
+}
+
+.movable{
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 0;
+    color: white;
+    font-style: italic;
+    font-size: 50px;
+    white-space: nowrap;
+
+    /* x and y run at different speeds = infinity (figure-8) */
+    animation:
+            moveX 6s ease-in-out infinite alternate,
+            moveY 3s ease-in-out -1.5s infinite alternate;
+}
+
+/* left:100% + translateX(-100%) = exactly touching the right edge */
+@keyframes moveX {
+    from { left: 0;    transform: translateX(0); }
+    to   { left: 100%; transform: translateX(-100%); }
+}
+
+@keyframes moveY {
+    from { top: 0;    margin-top: 0; }
+    to   { top: 100%; margin-top: -1.2em; }  /* ≈ text height, keeps it inside the bottom border */
+}
+
+.hero p{
+    font-style: oblique;
+    font-size: 30px;
+    color: white;
+}
