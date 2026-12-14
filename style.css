@@ -168,3 +168,76 @@ html{
     opacity: 1;
     visibility: visible;
 }
+.Project h2{
+    color:white;
+
+}
+.Project{
+    background-color: #10243e;
+    border-radius: 12px;
+    width: 100%;
+    height: 150%;
+    box-sizing: border-box;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px;
+}
+
+.project-card {
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    background: #ffffff;
+    color: #222;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.project-tech span {
+    background: #e5e7eb;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.github-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ffffff;
+    background: #24292e;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.github-link:hover {
+    background: #444;
+}
+
+.github-link img {
+    width: 12px;
+    height: 12px;
+    filter: invert(1);
+}
